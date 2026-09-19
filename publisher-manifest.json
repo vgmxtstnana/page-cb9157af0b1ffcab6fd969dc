@@ -1,0 +1,115 @@
+{
+  "version": 2,
+  "template_version": "ba56c49d796df3fbd899",
+  "page_size": 20,
+  "site_id": "20733465b7c8af07a601ec96",
+  "owner": "vgmxtstnana",
+  "repo": "page-cb9157af0b1ffcab6fd969dc",
+  "title": "森林互联(7KM)",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "cb9157af0b1ffcab6fd969dc",
+      "a": "森林互联(7KM)",
+      "b": "小火箭机场推荐",
+      "entity": "森林互联(7KM)",
+      "brand": "森林互联(7KM)",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "ddbc392b40fff4f7a800818d3ccfa033508a8c0ad2f3b60b925aac220c52335c",
+      "content": {
+        "primary_entity": "森林互联(7KM)",
+        "keyword1": "森林互联(7KM)",
+        "keyword2": "小火箭机场推荐",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备系统选择客户端，订阅配置更省心。",
+          "AI_CLIENTS_TITLE": "设备与客户端",
+          "AI_CLOSING_TEXT": "选对套餐，连上节点即刻出发。",
+          "AI_CLOSING_TITLE": "开启稳定加速体验",
+          "AI_DESCRIPTION": "，提供基础版、旗舰版与团队版三档订阅，覆盖每月 100GB 到 1000GB 流量与 3 至 20 台设备在线需求，适合个人流媒体、游戏加速及小型团队协作场景。",
+          "AI_FEATURES_INTRO": "从流量、设备数和线路类型三个维度选择森林互联(7KM)订阅。",
+          "AI_FEATURES_TITLE": "订阅要点",
+          "AI_FEATURE_TEXT_1": "基础版每月 100GB、3 台设备，适合轻度流媒体浏览；旗舰版每月 300GB、5 台设备，覆盖日常高带宽需求。",
+          "AI_FEATURE_TEXT_2": "团队版每月 1000GB、20 台设备在线，并支持企业定制路由，适合多人共用或小型办公环境。",
+          "AI_FEATURE_TEXT_3": "旗舰版配备 IPLC 专线游戏加速；按年付基础版 ¥150/年、旗舰版 ¥350/年、团队版 ¥850/年。",
+          "AI_FEATURE_TITLE_1": "流量与设备",
+          "AI_FEATURE_TITLE_2": "团队协作",
+          "AI_FEATURE_TITLE_3": "线路与周期",
+          "AI_GUIDE_INTRO": "确认设备数量与流量需求后，按客户端文档导入订阅即可使用。",
+          "AI_GUIDE_TITLE": "使用步骤",
+          "AI_HERO_INTRO": "森林互联(7KM)提供多档海外加速订阅，覆盖流媒体、游戏与团队办公场景，节点按套餐分层，设备数从 3 台到 20 台灵活可选。",
+          "AI_HERO_SUBTITLE": "多档订阅，按需选择",
+          "AI_HIGHLIGHT_1": "三档套餐可选",
+          "AI_HIGHLIGHT_2": "IPLC 游戏专线",
+          "AI_HIGHLIGHT_3": "年付更省费用",
+          "AI_PLANS_INTRO": "基础版适合轻度使用，旗舰版平衡流量与设备数，团队版面向多设备高流量场景，可按年付节省开支。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "根据日常设备数量与月流量，在基础版、旗舰版和团队版中选定一档。",
+          "AI_STEP_TEXT_2": "查看所选套餐对客户端版本与系统适配要求，确认设备可正常导入订阅。",
+          "AI_STEP_TEXT_3": "依照客户端文档添加订阅地址，完成节点选择与连接配置。",
+          "AI_STEP_TITLE_1": "选择服务",
+          "AI_STEP_TITLE_2": "查看适配",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "森林互联多档加速",
+          "AI_FAQ_ANSWER_1": "基础版支持3台设备同时在线，适合手机或电脑单人多设备使用。旗舰版支持5台，团队版支持20台，多设备家庭或办公环境建议选更高档位。",
+          "AI_FAQ_ANSWER_2": "可以。按年付只需支付十个月费用，基础版¥150/年，旗舰版¥350/年，团队版¥850/年，比按月购买更划算。",
+          "AI_FAQ_ANSWER_3": "基础版提供普通线路节点，旗舰版包含全节点原生流媒体解锁与IPLC专线游戏加速优化，团队版使用VIP专属高带宽节点。",
+          "AI_FAQ_ANSWER_4": "先确认设备数量与月流量需求，再参照客户端文档下载对应版本，导入订阅后即可连接使用，无需额外配置。",
+          "AI_FAQ_ANSWER_5": "7KM支持7x24优先工单支持，旗舰版与团队版可优先响应，团队版还配有专属客户经理跟进需求。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "一个套餐可以几台设备同时使用？",
+          "AI_FAQ_QUESTION_2": "按年付和按月付费用有区别吗？",
+          "AI_FAQ_QUESTION_3": "不同套餐的节点线路有什么不同？",
+          "AI_FAQ_QUESTION_4": "第一次使用需要做什么准备？",
+          "AI_FAQ_QUESTION_5": "遇到问题怎么获得支持？",
+          "AI_FAQ_TITLE": "常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "file_hashes": {
+    "index.html": "3ecd4aeef5f8a9609790a63aedb3d2b2d5f1e474e01ef09c42a911146959ef28",
+    "sitemap.xml": "d73540b07288301522ba9189ae9ce0898ccf46770efbe658c9e82a3c323997fa",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+  },
+  "revision": "04687b3fd6826d2b7ca2cf6b80425189b192f4f611f02fb08bb1c3f23da84f05"
+}
